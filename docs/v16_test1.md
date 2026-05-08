@@ -1,0 +1,87 @@
+# run_all.py report
+
+- runs: 1
+- workers: 15
+- max_prompt_tokens: 2048
+
+
+## Per-task summary
+
+| task | n_train | n_test | avg_acc | min | max | prompt_tk/req | compl_tk/req | time(s) |
+|---|---|---|---|---|---|---|---|---|
+| emotion | 18 | 200 | 54.5% | 54.5% | 54.5% | 891 | 44.3 | 80 |
+| go_emotions | 84 | 200 | 30.5% | 30.5% | 30.5% | 1175 | 38.2 | 69 |
+| medical_abstracts | 15 | 200 | 54.5% | 54.5% | 54.5% | 2163 | 56.4 | 68 |
+| newsgroups20 | 60 | 200 | 57.0% | 57.0% | 57.0% | 2604 | 73.7 | 79 |
+
+## Top confusions per task (worst pairs)
+
+
+### emotion
+
+- `sadness` → `anger` × 13
+- `joy` → `love` × 13
+- `sadness` → `love` × 7
+- `joy` → `surprise` × 7
+- `anger` → `sadness` × 6
+
+Sample mistakes:
+- text: `im feeling relieved yet painful but something inside me is creepily numb i feel like a ghost in the hallways the way i u...`
+  true=`joy` pred=`sadness`
+- text: `i cant write a review for a book i adore unless i am feeling in the adoring mood at that moment`
+  true=`love` pred=`joy`
+- text: `im feeling scared and the rage filled im mad at me`
+  true=`fear` pred=`anger`
+
+### go_emotions
+
+- `neutral` → `disapproval` × 13
+- `neutral` → `admiration` × 8
+- `neutral` → `surprise` × 8
+- `neutral` → `curiosity` × 5
+- `admiration` → `approval` × 5
+
+Sample mistakes:
+- text: `In da club- 50 cent, when you need that extra motivation to finish the cake in a time crunch`
+  true=`neutral` pred=`admiration`
+- text: `If you bought it from Levi’s I think they do it for free at their flagship store`
+  true=`neutral` pred=`approval`
+- text: `No one drinks Old Style`
+  true=`neutral` pred=`disapproval`
+
+### medical_abstracts
+
+- `general_pathological_conditions` → `cardiovascular_diseases` × 19
+- `general_pathological_conditions` → `nervous_system_diseases` × 12
+- `neoplasms` → `nervous_system_diseases` × 9
+- `digestive_system_diseases` → `general_pathological_conditions` × 8
+- `general_pathological_conditions` → `neoplasms` × 7
+
+Sample mistakes:
+- text: `The "numb cheek-limp lower lid" syndrome. A patient developed isolated numbness, 1st confined to the lateral nose and up...`
+  true=`general_pathological_conditions` pred=`nervous_system_diseases`
+- text: `Use of somatostatin for complications occurring after liver transplantation. Somatostatin can be helpful after liver tra...`
+  true=`general_pathological_conditions` pred=`digestive_system_diseases`
+- text: `Effect of hyperthermia in vitro and in vivo on adenine and pyridine nucleotide pools in human peripheral lymphocytes. Hy...`
+  true=`neoplasms` pred=`general_pathological_conditions`
+
+### newsgroups20
+
+- `talk.politics.guns` → `talk.politics.misc` × 6
+- `comp.windows.x` → `comp.graphics` × 4
+- `soc.religion.christian` → `talk.religion.misc` × 4
+- `rec.autos` → `talk.politics.misc` × 4
+- `sci.crypt` → `talk.politics.misc` × 3
+
+Sample mistakes:
+- text: `<It seems silly, but while I've located things like tgif that can  edit
+<gif  files, and various tools to convert to/fro...`
+  true=`comp.windows.x` pred=`comp.graphics`
+- text: `        Check out the shocks where they mount, at both ends. if you have
+    the type that have a loop?,from lack of a b...`
+  true=`rec.autos` pred=`comp.sys.ibm.pc.hardware`
+- text: `
+   Wow, look at alllthe pretty puddles!!!!
+
+  Jimmy crack koan, and I don't care, Jimmy crack koan and i don't care, Ji...`
+  true=`talk.religion.misc` pred=`alt.atheism`

@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtualenv
+.venv/
+venv/
+env/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local backups (during development)
+*.py.local
+*.bak
+*~
+
+# Claude Code metadata
+.claude/
+
+# Build artifacts
+build/
+dist/
+*.egg
+
+# Local secrets / config overrides (never commit API keys)
+.env
+.env.local
+secrets.json
+config.local.py
+
+# Heavy datasets fetched on demand (use tools/fetch_datasets.py)
+data/full/
+
+# Generated PDFs (rebuild with tools/build_pdf.py)
+docs/探索报告_new.pdf
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS junk
+*.lnk
+desktop.ini

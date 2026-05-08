@@ -1,0 +1,200 @@
+{"text": "What primary colors do you mix to make orange ?", "label": "entities"}
+{"text": "What is the spirometer test ?", "label": "description and abstract concepts"}
+{"text": "What is compounded interest ?", "label": "description and abstract concepts"}
+{"text": "What is the Illinois state flower ?", "label": "entities"}
+{"text": "What are antacids ?", "label": "description and abstract concepts"}
+{"text": "Who won Ms. American in 1989 ?", "label": "human beings"}
+{"text": "When was Thomas Jefferson born ?", "label": "numeric values"}
+{"text": "What is the location of Lake Champlain ?", "label": "locations"}
+{"text": "Where is the volcano Olympus Mons located ?", "label": "locations"}
+{"text": "What precious stone is a form of pure carbon ?", "label": "entities"}
+{"text": "Where is the Little League Museum ?", "label": "locations"}
+{"text": "What is leukemia ?", "label": "description and abstract concepts"}
+{"text": "What city 's newspaper is called `` The Star '' ?", "label": "locations"}
+{"text": "What is the largest city in the world ?", "label": "locations"}
+{"text": "Who was elected president of South Africa in 1994 ?", "label": "human beings"}
+{"text": "How fast is alcohol absorbed ?", "label": "numeric values"}
+{"text": "What year did the NFL go on strike ?", "label": "numeric values"}
+{"text": "What year did the U.S. buy Alaska ?", "label": "numeric values"}
+{"text": "What type of polymer is used for bulletproof vests ?", "label": "entities"}
+{"text": "How far is the service line from the net in tennis ?", "label": "numeric values"}
+{"text": "When was the telephone invented ?", "label": "numeric values"}
+{"text": "What is the colorful Korean traditional dress called ?", "label": "entities"}
+{"text": "When was Abraham Lincoln born ?", "label": "numeric values"}
+{"text": "How many hearts does an octopus have ?", "label": "numeric values"}
+{"text": "What mineral helps prevent osteoporosis ?", "label": "entities"}
+{"text": "Who invented Trivial Pursuit ?", "label": "human beings"}
+{"text": "What are platelets ?", "label": "description and abstract concepts"}
+{"text": "Where is John Wayne airport ?", "label": "locations"}
+{"text": "What is natural gas composed of ?", "label": "entities"}
+{"text": "What is the elevation of St. Louis , MO ?", "label": "numeric values"}
+{"text": "What is a group of turkeys called ?", "label": "entities"}
+{"text": "What is the name of the leader of Ireland ?", "label": "human beings"}
+{"text": "What is fibromyalgia ?", "label": "description and abstract concepts"}
+{"text": "What is the life expectancy for crickets ?", "label": "numeric values"}
+{"text": "What is autism ?", "label": "description and abstract concepts"}
+{"text": "Who was the first vice president of the U.S. ?", "label": "human beings"}
+{"text": "How many liters in a gallon ?", "label": "numeric values"}
+{"text": "What is quicksilver ?", "label": "description and abstract concepts"}
+{"text": "What is the sales tax rate in New York ?", "label": "numeric values"}
+{"text": "When was the Boston tea party ?", "label": "numeric values"}
+{"text": "What is mold ?", "label": "description and abstract concepts"}
+{"text": "How much of an apple is water ?", "label": "numeric values"}
+{"text": "What year was Mozart born ?", "label": "numeric values"}
+{"text": "What planet is known as the `` red '' planet ?", "label": "locations"}
+{"text": "What year did WWII begin ?", "label": "numeric values"}
+{"text": "What is the temperature of the sun 's surface ?", "label": "numeric values"}
+{"text": "What is the population of Venezuela ?", "label": "numeric values"}
+{"text": "What did Edward Binney and Howard Smith invent in 1903 ?", "label": "entities"}
+{"text": "What are the spots on dominoes called ?", "label": "entities"}
+{"text": "What are the twin cities ?", "label": "locations"}
+{"text": "What kind of gas is in a fluorescent bulb ?", "label": "entities"}
+{"text": "What is foreclosure ?", "label": "description and abstract concepts"}
+{"text": "What metal has the highest melting point ?", "label": "entities"}
+{"text": "Which U.S.A. president appeared on `` Laugh-In '' ?", "label": "human beings"}
+{"text": "What is a group of frogs called ?", "label": "entities"}
+{"text": "What state has the least amount of rain per year ?", "label": "locations"}
+{"text": "What causes gray hair ?", "label": "description and abstract concepts"}
+{"text": "What is the speed hummingbirds fly ?", "label": "numeric values"}
+{"text": "What is the brightest star ?", "label": "locations"}
+{"text": "Who founded American Red Cross ?", "label": "human beings"}
+{"text": "What city had a world fair in 1900 ?", "label": "locations"}
+{"text": "What continent is Egypt on ?", "label": "locations"}
+{"text": "What birthstone is turquoise ?", "label": "entities"}
+{"text": "Who was the first woman killed in the Vietnam War ?", "label": "human beings"}
+{"text": "What is bipolar disorder ?", "label": "description and abstract concepts"}
+{"text": "What was J.F.K. 's wife 's name ?", "label": "human beings"}
+{"text": "What are semiconductors ?", "label": "description and abstract concepts"}
+{"text": "How far is a nautical mile ?", "label": "numeric values"}
+{"text": "What color is indigo ?", "label": "entities"}
+{"text": "What is the effect of volcanoes on the climate ?", "label": "description and abstract concepts"}
+{"text": "What is the speed of light ?", "label": "numeric values"}
+{"text": "When were William Shakespeare 's twins born ?", "label": "numeric values"}
+{"text": "What is a thyroid ?", "label": "description and abstract concepts"}
+{"text": "What is Muscular Dystrophy ?", "label": "description and abstract concepts"}
+{"text": "Where is the Shawnee National Forest ?", "label": "locations"}
+{"text": "How long did Rip Van Winkle sleep ?", "label": "numeric values"}
+{"text": "What year did the Titanic start on its journey ?", "label": "numeric values"}
+{"text": "What are polymers ?", "label": "description and abstract concepts"}
+{"text": "What is cerebral palsy ?", "label": "description and abstract concepts"}
+{"text": "When is St. Patrick 's Day ?", "label": "numeric values"}
+{"text": "Who is Duke Ellington ?", "label": "human beings"}
+{"text": "What colors need to be mixed to get the color pink ?", "label": "entities"}
+{"text": "Who was the 22nd President of the US ?", "label": "human beings"}
+{"text": "What is a biosphere ?", "label": "description and abstract concepts"}
+{"text": "What does USPS stand for ?", "label": "abbreviation"}
+{"text": "What are cigarettes made of ?", "label": "entities"}
+{"text": "Who discovered America ?", "label": "human beings"}
+{"text": "What is the scientific name for elephant ?", "label": "entities"}
+{"text": "Who is the only president to serve 2 non-consecutive terms ?", "label": "human beings"}
+{"text": "Who wrote `` The Divine Comedy '' ?", "label": "human beings"}
+{"text": "What is peyote ?", "label": "description and abstract concepts"}
+{"text": "When was Ulysses S. Grant born ?", "label": "numeric values"}
+{"text": "Who painted the ceiling of the Sistine Chapel ?", "label": "human beings"}
+{"text": "What river in the US is known as the Big Muddy ?", "label": "locations"}
+{"text": "What is the active ingredient in baking soda ?", "label": "entities"}
+{"text": "What does CPR stand for ?", "label": "abbreviation"}
+{"text": "What color is a giraffe 's tongue ?", "label": "entities"}
+{"text": "Who is the tallest man in the world ?", "label": "human beings"}
+{"text": "What is acetaminophen ?", "label": "description and abstract concepts"}
+{"text": "What is Wimbledon ?", "label": "description and abstract concepts"}
+{"text": "Where is Prince Edward Island ?", "label": "locations"}
+{"text": "What is die-casting ?", "label": "description and abstract concepts"}
+{"text": "What county is Modesto , California in ?", "label": "locations"}
+{"text": "What is the distance in miles from the earth to the sun ?", "label": "numeric values"}
+{"text": "What is nanotechnology ?", "label": "description and abstract concepts"}
+{"text": "What is an earthquake ?", "label": "description and abstract concepts"}
+{"text": "What is sonar ?", "label": "description and abstract concepts"}
+{"text": "What is the major fault line near Kentucky ?", "label": "entities"}
+{"text": "What was W.C. Fields ' real name ?", "label": "human beings"}
+{"text": "Where is the volcano Mauna Loa ?", "label": "locations"}
+{"text": "The sun 's core , what is the temperature ?", "label": "numeric values"}
+{"text": "In which state would you find the Catskill Mountains ?", "label": "locations"}
+{"text": "What type of currency is used in Australia ?", "label": "entities"}
+{"text": "What river runs through Rowe , Italy ?", "label": "locations"}
+{"text": "Who was the first African American to play for the Brooklyn Dodgers ?", "label": "human beings"}
+{"text": "What is the width of a football field ?", "label": "numeric values"}
+{"text": "Where is the Mason/Dixon line ?", "label": "locations"}
+{"text": "What is sodium chloride ?", "label": "description and abstract concepts"}
+{"text": "What are the two houses of the Legislative branch ?", "label": "entities"}
+{"text": "What is schizophrenia ?", "label": "description and abstract concepts"}
+{"text": "What French province is cognac produced in ?", "label": "locations"}
+{"text": "How fast is sound ?", "label": "numeric values"}
+{"text": "What is an ulcer ?", "label": "description and abstract concepts"}
+{"text": "What is the effect of acid rain ?", "label": "description and abstract concepts"}
+{"text": "What is the rainiest place on Earth ?", "label": "locations"}
+{"text": "What does ciao mean ?", "label": "description and abstract concepts"}
+{"text": "What is cryptography ?", "label": "description and abstract concepts"}
+{"text": "What is a parasite ?", "label": "description and abstract concepts"}
+{"text": "What does the word fortnight mean ?", "label": "description and abstract concepts"}
+{"text": "What color is a poison arrow frog ?", "label": "entities"}
+{"text": "What is the gestation period for a cat ?", "label": "numeric values"}
+{"text": "When was President Kennedy shot ?", "label": "numeric values"}
+{"text": "What do meteorologists do ?", "label": "description and abstract concepts"}
+{"text": "What is mad cow disease ?", "label": "description and abstract concepts"}
+{"text": "What is vertigo ?", "label": "description and abstract concepts"}
+{"text": "What is the population of Australia ?", "label": "numeric values"}
+{"text": "What currency is used in Algeria ?", "label": "entities"}
+{"text": "How far is Pluto from the sun ?", "label": "numeric values"}
+{"text": "What is Australia 's national flower ?", "label": "entities"}
+{"text": "Who was the 23rd president of the United States ?", "label": "human beings"}
+{"text": "What is the atomic weight of silver ?", "label": "numeric values"}
+{"text": "What is poliomyelitis ?", "label": "description and abstract concepts"}
+{"text": "What is New York 's state bird ?", "label": "entities"}
+{"text": "What is the most common eye color ?", "label": "entities"}
+{"text": "What is a fuel cell ?", "label": "description and abstract concepts"}
+{"text": "What chain store is headquartered in Bentonville , Arkansas ?", "label": "human beings"}
+{"text": "When was the first kidney transplant ?", "label": "numeric values"}
+{"text": "What is a thermometer ?", "label": "description and abstract concepts"}
+{"text": "What is phenylalanine ?", "label": "description and abstract concepts"}
+{"text": "When is Father 's Day ?", "label": "numeric values"}
+{"text": "What are amphibians ?", "label": "description and abstract concepts"}
+{"text": "What is solar wind ?", "label": "description and abstract concepts"}
+{"text": "What is Hawaii 's state flower ?", "label": "entities"}
+{"text": "Where is Hitler buried ?", "label": "locations"}
+{"text": "What is acid rain ?", "label": "description and abstract concepts"}
+{"text": "What currency does Luxembourg use ?", "label": "entities"}
+{"text": "What is hybridization ?", "label": "description and abstract concepts"}
+{"text": "How old was Joan of Arc when she died ?", "label": "numeric values"}
+{"text": "What is amoxicillin ?", "label": "description and abstract concepts"}
+{"text": "What is the birthstone for June ?", "label": "entities"}
+{"text": "Where is Milan ?", "label": "locations"}
+{"text": "What do you call a professional map drawer ?", "label": "entities"}
+{"text": "Name a stimulant .", "label": "entities"}
+{"text": "When is the official first day of summer ?", "label": "numeric values"}
+{"text": "Which country has the most water pollution ?", "label": "locations"}
+{"text": "Which president was unmarried ?", "label": "human beings"}
+{"text": "When did Hawaii become a state ?", "label": "numeric values"}
+{"text": "What is an annuity ?", "label": "description and abstract concepts"}
+{"text": "What date was Dwight D. Eisenhower born ?", "label": "numeric values"}
+{"text": "Where are the Rocky Mountains ?", "label": "locations"}
+{"text": "What is nicotine ?", "label": "description and abstract concepts"}
+{"text": "When was Hiroshima bombed ?", "label": "numeric values"}
+{"text": "How old was Elvis Presley when he died ?", "label": "numeric values"}
+{"text": "How much fiber should you have per day ?", "label": "numeric values"}
+{"text": "What is Mardi Gras ?", "label": "description and abstract concepts"}
+{"text": "What is the highest dam in the U.S. ?", "label": "locations"}
+{"text": "What is another astronomic term for the Northern Lights ?", "label": "entities"}
+{"text": "What does target heart rate mean ?", "label": "description and abstract concepts"}
+{"text": "What fruit is Melba sauce made from ?", "label": "entities"}
+{"text": "What currency does Argentina use ?", "label": "entities"}
+{"text": "What is the statue of liberty made of ?", "label": "entities"}
+{"text": "What is an atom ?", "label": "description and abstract concepts"}
+{"text": "What is ozone depletion ?", "label": "description and abstract concepts"}
+{"text": "What is the Ohio state bird ?", "label": "entities"}
+{"text": "What is the source of natural gas ?", "label": "entities"}
+{"text": "What is bangers and mash ?", "label": "description and abstract concepts"}
+{"text": "What is rheumatoid arthritis ?", "label": "description and abstract concepts"}
+{"text": "What does a defibrillator do ?", "label": "description and abstract concepts"}
+{"text": "What is pilates ?", "label": "description and abstract concepts"}
+{"text": "What is the capital of Mongolia ?", "label": "locations"}
+{"text": "Material called linen is made from what plant ?", "label": "entities"}
+{"text": "How far away is the moon ?", "label": "numeric values"}
+{"text": "What is the capital of Yugoslavia ?", "label": "locations"}
+{"text": "What year did the Andy Griffith show begin ?", "label": "numeric values"}
+{"text": "What are the two types of twins ?", "label": "entities"}
+{"text": "When is hurricane season in the Caribbean ?", "label": "numeric values"}
+{"text": "What is relative humidity ?", "label": "description and abstract concepts"}
+{"text": "What breed of hunting dog did the Beverly Hillbillies own ?", "label": "entities"}
+{"text": "What are the animals that don 't have backbones called ?", "label": "entities"}
+{"text": "What is caffeine ?", "label": "description and abstract concepts"}
